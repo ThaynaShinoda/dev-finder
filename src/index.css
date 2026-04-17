@@ -1,0 +1,26 @@
+:root {
+  --purple-100: #E2D7FB;
+  --purple-200: #B8A4F4;
+  --purple: #7B3AED;
+  --yellow: #FFB01C;
+  --white-background: #F1F5F9;
+  --white: #FFFFFF;
+  --gray-100: #737373;
+  --black-text: #0D0A14;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  background-color: var(--purple-100);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}

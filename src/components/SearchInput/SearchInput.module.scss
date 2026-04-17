@@ -1,0 +1,121 @@
+.searchWrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 34.375rem;
+  width: 100%;
+  position: relative;
+
+  input {
+    max-width: 34.375rem;
+    width: 100%;
+    padding: 1rem;
+    padding-right: 3.25rem;
+    background-color: var(--white);
+    outline: none;
+    border: none;
+    border-radius: 1.5rem;
+    font-size: 1rem;
+  }
+
+  input::placeholder {
+    color: var(--purple-100);
+  }
+
+  .cancelButton {
+    position: absolute;
+    right: 0.75rem;
+    padding: 0.5rem;
+    background-color: var(--purple);
+    line-height: 0;
+    border-radius: 50%;
+    cursor: pointer;
+
+    svg {
+      background-color: transparent;
+      color: var(--white);
+    }
+  }
+  .cancelButton:hover {
+    background-color: var(--purple-200);
+  }
+}
+
+@media (max-width: 768px) {
+  .searchWrapper {
+    gap: 1rem;
+  }
+
+  .searchContainer {
+    max-width: none;
+    padding: 0 1rem;
+
+    input {
+      font-size: 0.95rem;
+    }
+  }
+
+  .dropdown {
+    width: calc(100% - 2rem);
+    max-width: none;
+  }
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 34.375rem;
+  margin-top: 0.5rem;
+  background-color: var(--white);
+  border-radius: 1rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  max-height: 24rem;
+  overflow-y: auto;
+
+  .suggestionsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    .suggestionItem {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem;
+      cursor: pointer;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background-color: #f9f9f9;
+      }
+
+      img {
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      span {
+        font-size: 1rem;
+        color: #666;
+      }
+    }
+  }
+}

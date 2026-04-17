@@ -1,0 +1,40 @@
+.sortBy {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: end;
+  margin-right: 2rem;
+  gap: 1rem;
+  font-size: 1rem;
+
+  select {
+    background-color: var(--white);
+    color: var(--purple);
+    padding: 0.2rem 1rem;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+  }
+}
+
+.repositoriesContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 220px);
+  gap: 1rem;
+  padding: 0 2rem 2rem 2rem;
+  justify-content: start;
+  align-content: start;
+}
+
+@media (max-width: 768px) {
+  .sortBy {
+    justify-content: start;
+    margin-right: 0;
+    flex-wrap: wrap;
+    padding: 0 1rem;
+  }
+
+  .repositoriesContainer {
+    grid-template-columns: 1fr;
+    padding: 0 1rem 1rem;
+  }
+}
